@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.mcctier.tagger.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerDisplayNameMixin",
+    "EntityDisplayNameMixin",
+    "ChatComponentMixin",
+    "OptionsScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

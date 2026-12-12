@@ -1,0 +1,27 @@
+{
+  "players": [
+    { "name": "Demo_HighTier", "region": "NA", "tester": true, "is_cracked": false, "retired": false,
+      "tiers": { "pot": "HT1", "nethpot": "HT1", "axe": "HT2", "sword": "HT2", "crystal": "LT2", "mace": "HT3" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 },
+    { "name": "Demo_VanillaPro", "region": "EU", "tester": true, "is_cracked": false, "retired": false,
+      "tiers": { "crystal": "HT1", "smp": "LT3", "uhc": "LT4" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 },
+    { "name": "Demo_Grinder", "region": "ASIA", "tester": false, "is_cracked": true, "retired": false,
+      "tiers": { "pot": "LT2", "nethpot": "LT2", "sword": "LT3", "axe": "LT3", "uhc": "LT2", "smp": "LT4", "mace": "LT5", "spear": "LT4" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 },
+    { "name": "Demo_Casual", "region": "SA", "tester": false, "is_cracked": false, "retired": false,
+      "tiers": { "pot": "LT4", "crystal": "LT5" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 },
+    { "name": "Demo_RetiredLegend", "region": "OCE", "tester": true, "is_cracked": false, "retired": true,
+      "tiers": { "sword": "HT1", "axe": "HT3" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 },
+    { "name": "Demo_Nether_Main", "region": "EU", "tester": false, "is_cracked": false, "retired": false,
+      "tiers": { "nethpot": "HT2", "mace": "LT2", "spear": "LT3" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 },
+    { "name": "Demo_Spear_Fan", "region": "NA", "tester": false, "is_cracked": false, "retired": false,
+      "tiers": { "spear": "HT3", "uhc": "LT3" },
+      "peakTiers": {}, "tiersRetired": {}, "points": 0 }
+  ],
+  "testerNames": ["Demo_HighTier", "Demo_VanillaPro"],
+  "retiredPlayers": []
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mcctier-tagger",
+  "version": "${version}",
+  "name": "MCCTier Tagger",
+  "description": "Shows MCCTIERS tiers in player nametags (HT1/LT3...) and chat. Loads the live tierlist from the MCCTIERS API automatically.",
+  "authors": [
+    "MCCTIERS"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mcctiertagger/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.mcctier.tagger.MCCTierTagger"
+    ]
+  },
+  "mixins": [
+    "mcctiertagger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
